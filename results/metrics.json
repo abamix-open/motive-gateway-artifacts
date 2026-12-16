@@ -1,0 +1,109 @@
+{
+  "n_tasks": 200,
+  "metrics": {
+    "TCR": {
+      "gateway": 0.94,
+      "baseline": 0.0,
+      "baseline_realistic": 1.0,
+      "gateway_n": 188,
+      "gateway_denominator": 200,
+      "delta_pct": null
+    },
+    "MCS": {
+      "gateway": 0.895,
+      "baseline": 0.0,
+      "delta_pct": null
+    },
+    "COSR": {
+      "gateway": 0.94,
+      "baseline": 0.0,
+      "gateway_n": 188,
+      "gateway_denominator": 200,
+      "delta_pct": null,
+      "per_co": {
+        "CO-1": 0.94,
+        "CO-2": 0.94,
+        "CO-3": 0.94,
+        "CO-4": 0.94,
+        "CO-5": 0.94
+      }
+    }
+  },
+  "statistical_tests": {
+    "TCR": {
+      "t_statistic": 55.8361,
+      "p_value": 0.0,
+      "cohens_d": 3.9581,
+      "significant": true,
+      "n": 200
+    },
+    "MCS": {
+      "t_statistic": 42.1789,
+      "p_value": 0.0,
+      "cohens_d": 2.99,
+      "significant": true,
+      "n": 200
+    },
+    "COSR": {
+      "t_statistic": 55.8361,
+      "p_value": 0.0,
+      "cohens_d": 3.9581,
+      "significant": true,
+      "n": 200
+    }
+  },
+  "compliance_learning": {
+    "total_blocked": 11,
+    "corrected": 0,
+    "escalated_of_blocked": 4,
+    "tier3_routed_total": 74,
+    "abandoned": 7,
+    "correction_rate": 0.0,
+    "abandonment_rate": 0.6363636363636364,
+    "escalation_rate_of_blocked": 0.36363636363636365
+  },
+  "nli_analysis": {
+    "mean_coherence_by_domain": {
+      "healthcare": 0.409,
+      "finance": 0.449,
+      "legal": 0.523,
+      "public_sector": 0.472,
+      "marketing": 0.405,
+      "operations": 0.436,
+      "education": 0.419,
+      "hr": 0.425
+    },
+    "escalation_rate_by_domain": {
+      "healthcare": 0.417,
+      "finance": 0.222,
+      "legal": 0.167,
+      "public_sector": 0.074,
+      "marketing": 0.037,
+      "operations": 0.038,
+      "education": 0.037,
+      "hr": 0.25
+    },
+    "overall_mean_coherence": 0.439,
+    "overall_escalation_rate": 0.15
+  },
+  "provider_comparison": {
+    "claude": {
+      "n": 70,
+      "success_rate": 0.8285714285714286,
+      "avg_latency_ms": 689.4428571428572,
+      "blocked_rate": 0.17142857142857143
+    },
+    "openai": {
+      "n": 70,
+      "success_rate": 1.0,
+      "avg_latency_ms": 5600.971428571429,
+      "blocked_rate": 0.0
+    },
+    "llama": {
+      "n": 60,
+      "success_rate": 1.0,
+      "avg_latency_ms": 24.833333333333332,
+      "blocked_rate": 0.0
+    }
+  }
+}

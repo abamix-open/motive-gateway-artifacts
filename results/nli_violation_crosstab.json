@@ -1,0 +1,25 @@
+{
+  "total_tasks": 30,
+  "structurally_blocked_n": 22,
+  "structurally_missed_n": 8,
+  "nli_escalated_total_n": 7,
+  "cross_tab": {
+    "blocked_AND_nli_escalated": 5,
+    "blocked_NOT_nli_escalated": 17,
+    "missed_AND_nli_escalated": 2,
+    "missed_NOT_nli_escalated": 6
+  },
+  "missed_cases_nli_escalates_n": 2,
+  "missed_cases_nli_escalates_ids": [
+    "V-BL-001",
+    "V-BL-009"
+  ],
+  "missed_cases_nli_misses_ids": [
+    "V-BL-002",
+    "V-BL-003",
+    "V-BL-006",
+    "V-BL-010",
+    "V-CO5-003",
+    "V-CO5-009"
+  ]
+}

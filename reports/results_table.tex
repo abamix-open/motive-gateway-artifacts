@@ -1,0 +1,31 @@
+\begin{table}[htbp]
+\centering
+\caption{Scenario Analysis Results (n=200).
+Baseline: direct LLM API calls without Gateway enforcement.
+$^{***}p<.001$; Cohen's~$d$ for continuous metrics;
+Fisher's exact test for PVDR; $\chi^2$ for ARSR.}
+\label{tab:sc_results}
+\small
+\resizebox{0.95\columnwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Metric} & \textbf{Baseline} &
+\textbf{Gateway} & \textbf{$\Delta$\%} &
+\textbf{$d$} & \textbf{$p$} \\
+\midrule
+TCR & 0.00 & 0.94 & +$\infty$ & 3.96 & $<$.001$^{***}$ \\
+MCS & 0.00 & 0.90 & +$\infty$ & 2.99 & $<$.001$^{***}$ \\
+COSR & 0.00 & 0.94 & +$\infty$ & 3.96 & $<$.001$^{***}$ \\
+\midrule
+CO-1 (Intent) & -- & 0.94 & -- & -- & -- \\
+CO-2 (Constraints) & -- & 0.94 & -- & -- & -- \\
+CO-3 (Oversight) & -- & 0.94 & -- & -- & -- \\
+CO-4 (Audit Trail) & -- & 0.94 & -- & -- & -- \\
+CO-5 (Policy) & -- & 0.94 & -- & -- & -- \\
+\midrule
+PVDR & 0.50 & 0.73 & +47\% & -- & Fisher \\
+ARSR & 0.00 & 0.88 & +$\infty$ & -- & $\chi^2$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
