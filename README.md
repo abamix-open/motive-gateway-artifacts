@@ -59,6 +59,12 @@ for path, info in m['files'].items():
 PY
 ```
 
+## Licence
+
+The artifacts in this repository are licensed under [CC BY 4.0](LICENSE)
+(Creative Commons Attribution 4.0 International). Attribution: cite the
+paper above.
+
 ## Reference implementation
 
 The MOTIVE Gateway reference implementation is proprietary software of
